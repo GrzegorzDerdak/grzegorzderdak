@@ -10,7 +10,7 @@ I'm Grzegorz, a front-end developer based in [Piła, Poland](https://www.google.
 
 <p align="center">
   <h2>How to reach me</h2>
-  <a href="https://www.linkedin.com/in/grzegorzderdak/">
+  <a href="https://www.linkedin.com/in/grzegorz-derdak/">
    <img src="https://skillicons.dev/icons?i=linkedin" />
   </a>
   <a href="https://github.com/GrzegorzDerdak">
